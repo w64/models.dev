@@ -1,0 +1,28 @@
+# BgGPT 4 — https://models.bggpt.ai/docs/ (accessed 2026-12-21)
+# reasoning_effort: none|low|medium|high (or omit = on). No image input via API. tool_choice: auto|none|required.
+schema = 2
+name = "BgGPT 4 G4 31B"
+description = "A strong agentic model adapted to the Bulgarian context, very good at information analysis and working with external tools. Very well suited to writing and editing Bulgarian text. Does not accept images through the API."
+open_weights = true
+release_date = "2026-12"
+
+[modalities]
+input = ["text"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = true, choice = ["auto", "none", "required"] }
+reasoning = { supported = true, effort = ["none", "low", "medium", "high"] }
+temperature = true
+top_p = true
+top_k = true
+
+[limit]
+context = 32_768
+output = 8_192
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,28 @@
+# BgGPT 4 — https://models.bggpt.ai/docs/ (accessed 2026-12-21)
+# BgGPT-4-Q3.8-27B with 128k context. reasoning_effort: none|low|medium|xhigh. Vision supported.
+schema = 2
+name = "BgGPT 4 Q3.8 27B (128k)"
+description = "BgGPT-4-Q3.8-27B with up to 128k tokens of context."
+open_weights = true
+release_date = "2026-12"
+
+[modalities]
+input = ["text", "image/png", "image/jpeg"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = true, choice = ["auto", "none", "required"] }
+reasoning = { supported = true, effort = ["none", "low", "medium", "xhigh"] }
+temperature = true
+top_p = true
+top_k = true
+
+[limit]
+context = 131_072
+output = 8_192
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

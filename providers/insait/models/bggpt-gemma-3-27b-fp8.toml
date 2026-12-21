@@ -1,0 +1,29 @@
+# BgGPT 3.0 (previous generation), still served — https://models.bggpt.ai/docs/ (accessed 2026-12-21)
+# No reasoning documented for this model.
+schema = 2
+name = "BgGPT 3.0 27B (FP8)"
+description = "Previous-generation BgGPT 3.0 model (based on Gemma 3), FP8-quantized, still available through the API."
+open_weights = true
+knowledge = "2024-09"
+release_date = "2025-06"
+
+[modalities]
+input = ["text"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = true, choice = ["auto", "none", "required"] }
+reasoning = { supported = false }
+temperature = true
+top_p = true
+top_k = true
+
+[limit]
+context = 65_536
+output = 8_192
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

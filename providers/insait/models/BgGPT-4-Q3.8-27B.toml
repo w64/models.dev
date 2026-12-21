@@ -1,0 +1,28 @@
+# BgGPT 4 — https://models.bggpt.ai/docs/ (accessed 2026-12-21)
+# reasoning_effort: none|low|medium|xhigh. Vision supported. tool_choice: auto|none|required.
+schema = 2
+name = "BgGPT 4 Q3.8 27B"
+description = "A general-purpose agentic model adapted to the Bulgarian context, especially strong at knowledge, logical reasoning, programming, information analysis and planning. Very well suited to writing Bulgarian text."
+open_weights = true
+release_date = "2026-12"
+
+[modalities]
+input = ["text", "image/png", "image/jpeg"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = true, choice = ["auto", "none", "required"] }
+reasoning = { supported = true, effort = ["none", "low", "medium", "xhigh"] }
+temperature = true
+top_p = true
+top_k = true
+
+[limit]
+context = 32_768
+output = 8_192
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

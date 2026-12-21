@@ -1,0 +1,8 @@
+# INSAIT / BgGPT — OpenAI-compatible API.
+# Source: https://models.bggpt.ai/docs/ (accessed 2026-12-21)
+name = "INSAIT"
+npm = "@ai-sdk/openai-compatible"
+opencodeai = "@opencode/ai/providers/openai-compatible"
+env = ["BGGPT_API_KEY"]
+api = "https://api.bggpt.ai/v1"
+doc = "https://models.bggpt.ai/docs/"
